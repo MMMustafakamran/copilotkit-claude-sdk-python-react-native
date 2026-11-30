@@ -1,4 +1,4 @@
-# ADDED: one agent server for every guide page (port 8343). No React Native page shows how to serve its
+# ADDED: one agent server for the guide pages that need a Claude agent (port 8343). No React Native page shows how to serve its
 # Claude Agent SDK agent; each page's agent (backend/agents/<page>.py) is mounted at /<page-id>.
 # ClaudeAgentAdapter routes use the handler of the Claude Agent SDK quickstart's main.py
 # (docs.copilotkit.ai/claude-sdk-python/quickstart, "Use an existing agent": RunAgentInput -> EventEncoder SSE);
@@ -18,15 +18,9 @@ load_dotenv()
 
 from agents import (  # noqa: E402
     frontend_tools,
-    governed_actions,
-    headless_ui,
     hitl,
     hitl_headless,
-    markdown,
-    multimodal_attachments,
-    prebuilt_components,
     programmatic_control,
-    shared_state_rendering,
     state_rendering,
     tool_rendering,
     use_interrupt,
@@ -100,14 +94,8 @@ def _mount(path: str, stream: Callable[[RunAgentInput], AsyncIterator[str]]) -> 
         return StreamingResponse(event_stream(), media_type="text/event-stream", headers=SSE_HEADERS)
 
 
-# Pages that show no agent: the quickstart main.py adapter (agents/<page>.py).
-_mount("/prebuilt-components", _adapter_stream(prebuilt_components.adapter))
-_mount("/markdown", _adapter_stream(markdown.adapter))
-_mount("/headless-ui", _adapter_stream(headless_ui.adapter))
-_mount("/multimodal", _adapter_stream(multimodal_attachments.adapter))
-_mount("/rendering-in-app", _adapter_stream(shared_state_rendering.adapter))
+# Pages that show no agent but need one beyond the quickstart runtime: the quickstart main.py adapter.
 _mount("/programmatic-control", _adapter_stream(programmatic_control.adapter))
-_mount("/governed-actions", _adapter_stream(governed_actions.adapter))
 _mount("/hitl-headless", _adapter_stream(hitl_headless.adapter))
 # Pages whose agent step is a prompt or a helper on top of that adapter.
 _mount("/frontend-tools", _adapter_stream(frontend_tools.adapter))

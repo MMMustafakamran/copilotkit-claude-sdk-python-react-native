@@ -2,7 +2,7 @@ import { CopilotKitProvider } from "@copilotkit/react-native/headless";
 import { CopilotChat } from "@copilotkit/react-native/components";
 
 // See the quickstart for emulator and device hosts.
-const runtimeUrl = "http://10.0.2.2:8342/prebuilt-components/api/copilotkit"; // CHANGED: emulator host 10.0.2.2 and harness port (doc: localhost:8200; "See the quickstart for emulator and device hosts")
+const runtimeUrl = "http://10.0.2.2:8341/api/copilotkit"; // CHANGED: emulator host 10.0.2.2 and harness port (doc: localhost:8200; "See the quickstart for emulator and device hosts")
 
 export default function App() {
   return (

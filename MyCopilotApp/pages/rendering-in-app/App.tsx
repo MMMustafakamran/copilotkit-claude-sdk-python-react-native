@@ -5,7 +5,7 @@ import { CopilotKitProvider } from "@copilotkit/react-native/headless";
 import { CopilotModal, type CopilotModalRef } from "@copilotkit/react-native/components";
 import { TaskBoard } from "./src/TaskBoard";
 
-const runtimeUrl = "http://10.0.2.2:8342/rendering-in-app/api/copilotkit"; // CHANGED: emulator host 10.0.2.2 and harness port (doc: localhost:8200; "See the quickstart for emulator and device hosts")
+const runtimeUrl = "http://10.0.2.2:8341/api/copilotkit"; // CHANGED: emulator host 10.0.2.2 and harness port (doc: localhost:8200; "See the quickstart for emulator and device hosts")
 
 export default function App() {
   const chatRef = useRef<CopilotModalRef>(null);

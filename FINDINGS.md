@@ -60,7 +60,7 @@ Stack: `@copilotkit/react-native` 1.90.2, `@copilotkit/runtime` 1.90.2, `@ag-ui/
 - **#15** Headless Interrupts: `./src/ChatScreen` is imported but never shown (the quickstart's is used).
 - **#16** Governed Action Approval UI: the interrupt agent example is LangGraph only (`from langgraph.types import interrupt`, `deliver_email` undefined); the page is run with its `useHumanInTheLoop` path.
 - **#17** Programmatic Control: "Wrap Claude Agent SDK once to expose that endpoint" shows no code; the subscribe excerpt uses an undefined `setStatus`, and nothing renders `request`.
-- **#18** Prebuilt Components, Markdown, Headless UI, Multimodal Attachments, Render agent state, Headless Interrupts and Governed Actions show no agent; they run on the `ClaudeAgentAdapter` from the Claude Agent SDK quickstart's `main.py` (see #1).
+- **#18** Prebuilt Components, Markdown, Headless UI, Multimodal Attachments, Render agent state and Governed Actions show no agent: they run on the quickstart's runtime (`localhost:8200`, its built-in OpenAI agent), so a Claude agent is never involved (see #1). Headless Interrupts and Programmatic Control also show none and run on the `ClaudeAgentAdapter` from the Claude Agent SDK quickstart's `main.py`.
 
 ## Build-only
 

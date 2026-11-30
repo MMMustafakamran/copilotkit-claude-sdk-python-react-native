@@ -1,4 +1,4 @@
-// ADDED: Copilot Runtime for the guide pages (port 8342). No React Native page wires a Claude Agent SDK
+// ADDED: Copilot Runtime for the guide pages that show a Claude Agent SDK agent (port 8342). No React Native page wires a Claude Agent SDK
 // agent into the runtime; the wiring is the Backend section's "Connect AG-UI agents" (HttpAgent pointing
 // at the agent server). One runtime per page, mounted at /<page-id>/api/copilotkit, each with the page's
 // agent as `default` (the id the page's chat uses), plus `researcher` on State Rendering (its chat uses
@@ -10,23 +10,17 @@ import { createCopilotNodeListener } from "@copilotkit/runtime/v2/node";
 
 const AGENT_SERVER = process.env.AGENT_SERVER_URL ?? "http://localhost:8343";
 const PAGES: Record<string, { path: string; ids?: string[] }> = {
-  "prebuilt-components": { path: "/prebuilt-components" },
-  markdown: { path: "/markdown" },
-  "headless-ui": { path: "/headless-ui" },
-  multimodal: { path: "/multimodal" },
   "frontend-tools": { path: "/frontend-tools" },
   "tool-based": { path: "/tool-based" },
   "tool-rendering": { path: "/tool-rendering" },
   // State Rendering: the page's agent_server.py endpoint (shared_state_read_write_agent.py)
   "state-rendering": { path: "/state-rendering/shared-state-read-write", ids: ["default", "researcher"] },
   "shared-state": { path: "/shared-state-read-write" },
-  "rendering-in-app": { path: "/rendering-in-app" },
   "state-streaming": { path: "/state-streaming" },
   "agent-readonly": { path: "/agent-readonly" },
   "human-in-the-loop": { path: "/human-in-the-loop" },
   "use-interrupt": { path: "/use-interrupt" },
   "hitl-headless": { path: "/hitl-headless" },
-  "governed-actions": { path: "/governed-actions" },
   subagents: { path: "/subagents" },
   "programmatic-control": { path: "/programmatic-control" },
 };

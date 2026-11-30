@@ -4,7 +4,7 @@ import { View } from "react-native";
 import { CopilotKitProvider } from "@copilotkit/react-native/headless";
 import { ChatScreen } from "./src/ChatScreen";
 
-const runtimeUrl = "http://10.0.2.2:8342/markdown/api/copilotkit"; // CHANGED: harness runtime for this page (emulator host 10.0.2.2)
+const runtimeUrl = "http://10.0.2.2:8341/api/copilotkit"; // CHANGED: harness runtime for this page (emulator host 10.0.2.2)
 
 export default function App() {
   return (
