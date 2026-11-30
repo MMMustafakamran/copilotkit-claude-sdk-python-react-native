@@ -1,0 +1,262 @@
+{
+ "root": "react-native/claude-sdk-python",
+ "savedAt": "2026-11-30",
+ "pages": {
+  "/react-native/openai-agents-python/generative-ui": [
+   "/react-native/openai-agents-python/custom-look-and-feel/headless-ui",
+   "/react-native/openai-agents-python/generative-ui/state-rendering",
+   "/react-native/openai-agents-python/generative-ui/tool-based",
+   "/react-native/openai-agents-python/generative-ui/tool-rendering",
+   "/react-native/openai-agents-python/human-in-the-loop"
+  ],
+  "/react-native/openai-agents-python/build-with-agents": [],
+  "/react-native/openai-agents-python/multi-agent/subagents": [
+   "/react-native/openai-agents-python/shared-state",
+   "/react-native/openai-agents-python/shared-state/streaming"
+  ],
+  "/react-native/openai-agents-python/frontend-tools": [
+   "/react-native/openai-agents-python/generative-ui/tool-based",
+   "/react-native/openai-agents-python/generative-ui/tool-rendering",
+   "/react-native/openai-agents-python/human-in-the-loop",
+   "/react-native/openai-agents-python/quickstart"
+  ],
+  "/react-native/openai-agents-python/webmcp": [
+   "/react-native/openai-agents-python/frontend-tools"
+  ],
+  "/react-native/openai-agents-python": [
+   "/react-native/openai-agents-python/backend/copilot-runtime",
+   "/react-native/openai-agents-python/build-with-agents",
+   "/react-native/openai-agents-python/cli",
+   "/react-native/openai-agents-python/inspector"
+  ],
+  "/react-native/openai-agents-python/community-frameworks": [],
+  "/react-native/openai-agents-python/custom-look-and-feel/markdown": [
+   "/react-native/openai-agents-python/generative-ui/tool-rendering",
+   "/react-native/openai-agents-python/quickstart"
+  ],
+  "/react-native/openai-agents-python/telemetry": [],
+  "/react-native/openai-agents-python/multimodal-attachments": [],
+  "/react-native/openai-agents-python/prebuilt-components": [
+   "/react-native/openai-agents-python/custom-look-and-feel/headless-ui",
+   "/react-native/openai-agents-python/human-in-the-loop/useInterrupt",
+   "/react-native/openai-agents-python/multimodal-attachments",
+   "/react-native/openai-agents-python/quickstart"
+  ],
+  "/react-native/openai-agents-python/custom-look-and-feel/headless-ui": [
+   "/react-native/openai-agents-python/custom-look-and-feel/markdown",
+   "/react-native/openai-agents-python/generative-ui/tool-rendering",
+   "/react-native/openai-agents-python/human-in-the-loop/headless",
+   "/react-native/openai-agents-python/prebuilt-components",
+   "/react-native/openai-agents-python/programmatic-control",
+   "/react-native/openai-agents-python/quickstart"
+  ],
+  "/react-native/openai-agents-python/generative-ui/tool-based": [
+   "/react-native/openai-agents-python/custom-look-and-feel/headless-ui",
+   "/react-native/openai-agents-python/generative-ui/tool-rendering",
+   "/react-native/openai-agents-python/human-in-the-loop"
+  ],
+  "/react-native/openai-agents-python/generative-ui/tool-rendering": [
+   "/react-native/openai-agents-python/custom-look-and-feel/headless-ui",
+   "/react-native/openai-agents-python/frontend-tools"
+  ],
+  "/react-native/openai-agents-python/shared-state": [
+   "/react-native/openai-agents-python/programmatic-control",
+   "/react-native/openai-agents-python/shared-state/agent-readonly",
+   "/react-native/openai-agents-python/shared-state/rendering-in-app",
+   "/react-native/openai-agents-python/shared-state/streaming"
+  ],
+  "/react-native/openai-agents-python/generative-ui/state-rendering": [
+   "/react-native/openai-agents-python/custom-look-and-feel/headless-ui",
+   "/react-native/openai-agents-python/shared-state",
+   "/react-native/openai-agents-python/shared-state/streaming"
+  ],
+  "/react-native/openai-agents-python/shared-state/rendering-in-app": [
+   "/react-native/openai-agents-python/shared-state",
+   "/react-native/openai-agents-python/shared-state/agent-readonly",
+   "/react-native/openai-agents-python/shared-state/streaming"
+  ],
+  "/react-native/openai-agents-python/shared-state/streaming": [
+   "/react-native/openai-agents-python/shared-state"
+  ],
+  "/react-native/openai-agents-python/human-in-the-loop/useInterrupt": [
+   "/react-native/openai-agents-python/human-in-the-loop"
+  ],
+  "/react-native/openai-agents-python/shared-state/agent-readonly": [
+   "/react-native/openai-agents-python/shared-state",
+   "/react-native/openai-agents-python/shared-state/streaming"
+  ],
+  "/react-native/openai-agents-python/human-in-the-loop": [
+   "/react-native/openai-agents-python/custom-look-and-feel/headless-ui",
+   "/react-native/openai-agents-python/human-in-the-loop/headless",
+   "/react-native/openai-agents-python/human-in-the-loop/useInterrupt"
+  ],
+  "/react-native/openai-agents-python/human-in-the-loop/headless": [
+   "/react-native/openai-agents-python/human-in-the-loop",
+   "/react-native/openai-agents-python/human-in-the-loop/useInterrupt"
+  ],
+  "/react-native/openai-agents-python/human-in-the-loop/governed-actions": [
+   "/react-native/openai-agents-python/custom-look-and-feel/headless-ui",
+   "/react-native/openai-agents-python/frontend-tools",
+   "/react-native/openai-agents-python/human-in-the-loop",
+   "/react-native/openai-agents-python/human-in-the-loop/useInterrupt"
+  ],
+  "/react-native/openai-agents-python/inspector": [
+   "/react-native/openai-agents-python/AG-UI-Streams",
+   "/react-native/openai-agents-python/agent-config",
+   "/react-native/openai-agents-python/agentic-protocols/ag-ui",
+   "/react-native/openai-agents-python/backend/copilot-runtime",
+   "/react-native/openai-agents-python/backend/runtime-endpoints",
+   "/react-native/openai-agents-python/frontend-tools",
+   "/react-native/openai-agents-python/intelligence/overview",
+   "/react-native/openai-agents-python/intelligence/quickstart",
+   "/react-native/openai-agents-python/learning",
+   "/react-native/openai-agents-python/quickstart",
+   "/react-native/openai-agents-python/shared-state",
+   "/react-native/openai-agents-python/shared-state/agent-readonly",
+   "/react-native/openai-agents-python/troubleshooting/debug-mode",
+   "/react-native/openai-agents-python/vs-code-extension"
+  ],
+  "/react-native/openai-agents-python/runtime-server-adapter": [
+   "/react-native/openai-agents-python/intelligence/quickstart"
+  ],
+  "/react-native/openai-agents-python/quickstart": [
+   "/react-native/openai-agents-python/backend/copilot-runtime",
+   "/react-native/openai-agents-python/build-with-agents",
+   "/react-native/openai-agents-python/cli",
+   "/react-native/openai-agents-python/inspector"
+  ],
+  "/react-native/openai-agents-python/vs-code-extension": [
+   "/react-native/openai-agents-python/troubleshooting/event-inspector"
+  ],
+  "/react-native/openai-agents-python/programmatic-control": [
+   "/react-native/openai-agents-python/custom-look-and-feel/headless-ui",
+   "/react-native/openai-agents-python/frontend-tools",
+   "/react-native/openai-agents-python/human-in-the-loop"
+  ],
+  "/react-native/claude-sdk-python/webmcp": [
+   "/react-native/claude-sdk-python/frontend-tools"
+  ],
+  "/react-native/claude-sdk-python/build-with-agents": [],
+  "/react-native/claude-sdk-python/generative-ui": [
+   "/react-native/claude-sdk-python/custom-look-and-feel/headless-ui",
+   "/react-native/claude-sdk-python/generative-ui/state-rendering",
+   "/react-native/claude-sdk-python/generative-ui/tool-based",
+   "/react-native/claude-sdk-python/generative-ui/tool-rendering",
+   "/react-native/claude-sdk-python/human-in-the-loop"
+  ],
+  "/react-native/claude-sdk-python/multi-agent/subagents": [
+   "/react-native/claude-sdk-python/shared-state",
+   "/react-native/claude-sdk-python/shared-state/streaming"
+  ],
+  "/react-native/claude-sdk-python": [
+   "/react-native/claude-sdk-python/backend/copilot-runtime",
+   "/react-native/claude-sdk-python/build-with-agents",
+   "/react-native/claude-sdk-python/cli",
+   "/react-native/claude-sdk-python/inspector"
+  ],
+  "/react-native/claude-sdk-python/community-frameworks": [],
+  "/react-native/claude-sdk-python/frontend-tools": [
+   "/react-native/claude-sdk-python/generative-ui/tool-based",
+   "/react-native/claude-sdk-python/generative-ui/tool-rendering",
+   "/react-native/claude-sdk-python/human-in-the-loop",
+   "/react-native/claude-sdk-python/quickstart"
+  ],
+  "/react-native/claude-sdk-python/telemetry": [],
+  "/react-native/claude-sdk-python/prebuilt-components": [
+   "/react-native/claude-sdk-python/custom-look-and-feel/headless-ui",
+   "/react-native/claude-sdk-python/human-in-the-loop/useInterrupt",
+   "/react-native/claude-sdk-python/multimodal-attachments",
+   "/react-native/claude-sdk-python/quickstart"
+  ],
+  "/react-native/claude-sdk-python/custom-look-and-feel/markdown": [
+   "/react-native/claude-sdk-python/generative-ui/tool-rendering",
+   "/react-native/claude-sdk-python/quickstart"
+  ],
+  "/react-native/claude-sdk-python/multimodal-attachments": [],
+  "/react-native/claude-sdk-python/custom-look-and-feel/headless-ui": [
+   "/react-native/claude-sdk-python/custom-look-and-feel/markdown",
+   "/react-native/claude-sdk-python/generative-ui/tool-rendering",
+   "/react-native/claude-sdk-python/human-in-the-loop/headless",
+   "/react-native/claude-sdk-python/prebuilt-components",
+   "/react-native/claude-sdk-python/programmatic-control",
+   "/react-native/claude-sdk-python/quickstart"
+  ],
+  "/react-native/claude-sdk-python/generative-ui/tool-based": [
+   "/react-native/claude-sdk-python/custom-look-and-feel/headless-ui",
+   "/react-native/claude-sdk-python/generative-ui/tool-rendering",
+   "/react-native/claude-sdk-python/human-in-the-loop"
+  ],
+  "/react-native/claude-sdk-python/generative-ui/tool-rendering": [
+   "/react-native/claude-sdk-python/custom-look-and-feel/headless-ui",
+   "/react-native/claude-sdk-python/frontend-tools"
+  ],
+  "/react-native/claude-sdk-python/generative-ui/state-rendering": [
+   "/react-native/claude-sdk-python/custom-look-and-feel/headless-ui",
+   "/react-native/claude-sdk-python/shared-state",
+   "/react-native/claude-sdk-python/shared-state/streaming"
+  ],
+  "/react-native/claude-sdk-python/shared-state/rendering-in-app": [
+   "/react-native/claude-sdk-python/shared-state",
+   "/react-native/claude-sdk-python/shared-state/agent-readonly",
+   "/react-native/claude-sdk-python/shared-state/streaming"
+  ],
+  "/react-native/claude-sdk-python/shared-state": [
+   "/react-native/claude-sdk-python/programmatic-control",
+   "/react-native/claude-sdk-python/shared-state/agent-readonly",
+   "/react-native/claude-sdk-python/shared-state/rendering-in-app",
+   "/react-native/claude-sdk-python/shared-state/streaming"
+  ],
+  "/react-native/claude-sdk-python/shared-state/agent-readonly": [
+   "/react-native/claude-sdk-python/shared-state",
+   "/react-native/claude-sdk-python/shared-state/streaming"
+  ],
+  "/react-native/claude-sdk-python/shared-state/streaming": [
+   "/react-native/claude-sdk-python/shared-state"
+  ],
+  "/react-native/claude-sdk-python/human-in-the-loop": [
+   "/react-native/claude-sdk-python/custom-look-and-feel/headless-ui",
+   "/react-native/claude-sdk-python/human-in-the-loop/headless",
+   "/react-native/claude-sdk-python/human-in-the-loop/useInterrupt"
+  ],
+  "/react-native/claude-sdk-python/human-in-the-loop/useInterrupt": [
+   "/react-native/claude-sdk-python/human-in-the-loop"
+  ],
+  "/react-native/claude-sdk-python/human-in-the-loop/headless": [
+   "/react-native/claude-sdk-python/human-in-the-loop",
+   "/react-native/claude-sdk-python/human-in-the-loop/useInterrupt"
+  ],
+  "/react-native/claude-sdk-python/human-in-the-loop/governed-actions": [
+   "/react-native/claude-sdk-python/custom-look-and-feel/headless-ui",
+   "/react-native/claude-sdk-python/frontend-tools",
+   "/react-native/claude-sdk-python/human-in-the-loop",
+   "/react-native/claude-sdk-python/human-in-the-loop/useInterrupt"
+  ],
+  "/react-native/claude-sdk-python/inspector": [
+   "/react-native/claude-sdk-python/AG-UI-Streams",
+   "/react-native/claude-sdk-python/agent-config",
+   "/react-native/claude-sdk-python/agentic-protocols/ag-ui",
+   "/react-native/claude-sdk-python/backend/copilot-runtime",
+   "/react-native/claude-sdk-python/backend/runtime-endpoints",
+   "/react-native/claude-sdk-python/frontend-tools",
+   "/react-native/claude-sdk-python/intelligence/overview",
+   "/react-native/claude-sdk-python/intelligence/quickstart",
+   "/react-native/claude-sdk-python/learning",
+   "/react-native/claude-sdk-python/quickstart",
+   "/react-native/claude-sdk-python/shared-state",
+   "/react-native/claude-sdk-python/shared-state/agent-readonly",
+   "/react-native/claude-sdk-python/troubleshooting/debug-mode",
+   "/react-native/claude-sdk-python/vs-code-extension"
+  ],
+  "/react-native/claude-sdk-python/vs-code-extension": [
+   "/react-native/claude-sdk-python/troubleshooting/event-inspector"
+  ],
+  "/react-native/claude-sdk-python/runtime-server-adapter": [
+   "/react-native/claude-sdk-python/intelligence/quickstart"
+  ],
+  "/react-native/claude-sdk-python/programmatic-control": [
+   "/react-native/claude-sdk-python/custom-look-and-feel/headless-ui",
+   "/react-native/claude-sdk-python/frontend-tools",
+   "/react-native/claude-sdk-python/human-in-the-loop"
+  ]
+ }
+}
