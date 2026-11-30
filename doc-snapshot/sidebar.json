@@ -48,26 +48,6 @@
    "group": "Other > Troubleshooting"
   },
   {
-   "url": "/react-native/claude-sdk-python/prebuilt-components",
-   "name": "Prebuilt Components",
-   "group": "Basics > Chat"
-  },
-  {
-   "url": "/react-native/claude-sdk-python/custom-look-and-feel/markdown",
-   "name": "Markdown Rendering",
-   "group": "Basics > Custom Look and Feel"
-  },
-  {
-   "url": "/react-native/claude-sdk-python/custom-look-and-feel/headless-ui",
-   "name": "Headless UI",
-   "group": "Basics > Custom Look and Feel"
-  },
-  {
-   "url": "/react-native/claude-sdk-python/multimodal-attachments",
-   "name": "Multimodal Attachments",
-   "group": "Basics > Custom Look and Feel"
-  },
-  {
    "url": "/react-native/claude-sdk-python/generative-ui/tool-based",
    "name": "Components as Tools",
    "group": "Generative UI > Controlled"
@@ -81,6 +61,26 @@
    "url": "/react-native/claude-sdk-python/generative-ui/state-rendering",
    "name": "State Rendering",
    "group": "Generative UI > Controlled"
+  },
+  {
+   "url": "/react-native/claude-sdk-python/prebuilt-components",
+   "name": "Prebuilt Components",
+   "group": "Basics > Chat"
+  },
+  {
+   "url": "/react-native/claude-sdk-python/multimodal-attachments",
+   "name": "Multimodal Attachments",
+   "group": "Basics > Custom Look and Feel"
+  },
+  {
+   "url": "/react-native/claude-sdk-python/custom-look-and-feel/markdown",
+   "name": "Markdown Rendering",
+   "group": "Basics > Custom Look and Feel"
+  },
+  {
+   "url": "/react-native/claude-sdk-python/custom-look-and-feel/headless-ui",
+   "name": "Headless UI",
+   "group": "Basics > Custom Look and Feel"
   },
   {
    "url": "/react-native/claude-sdk-python/shared-state",

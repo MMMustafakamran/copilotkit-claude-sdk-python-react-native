@@ -1,5 +1,5 @@
 # ADDED: the multimodal-attachments page shows no Claude Agent SDK agent; this is the quickstart main.py adapter
-# (docs.copilotkit.ai/claude-sdk-python/quickstart, "Use an existing agent"), served at /multimodal-attachments.
+# (docs.copilotkit.ai/claude-sdk-python/quickstart, "Use an existing agent"), served at /multimodal.
 import os  # ADDED: from quickstart main.py
 
 from ag_ui_claude_sdk import ClaudeAgentAdapter  # ADDED: from quickstart main.py

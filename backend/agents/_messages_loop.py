@@ -28,7 +28,7 @@ from ag_ui.core import (
 )
 from ag_ui.encoder import EventEncoder
 
-DEFAULT_ANTHROPIC_MODEL = "claude-haiku-5-5"  # CHANGED: cheapest Claude for cost while building (doc uses claude-opus-4-8)
+DEFAULT_ANTHROPIC_MODEL = "claude-haiku-5-5"  # ADDED: never defined on the pages. CHANGED: cheapest Claude for cost while building (the Claude Agent SDK quickstart main.py default is claude-opus-4-8)
 
 
 def normalize_claude_model(model: str) -> str:  # ADDED: never defined on the pages; identity
