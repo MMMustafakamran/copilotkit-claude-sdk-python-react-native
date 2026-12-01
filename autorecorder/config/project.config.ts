@@ -14,6 +14,9 @@
  * adaptation cannot pass as finished.
  */
 
+// CHANGED: clips are H.264 .mp4 (1080p, crf 20) for this harness, ~3x smaller than VP8 .webm. Unset = .webm.
+process.env.AUTORECORD_CODEC ??= 'h264';
+
 /** Sentinel for values an adaptation must supply. Doctor fails while any remain. */
 export const REPLACE_ME = 'REPLACE_ME' as const;
 
