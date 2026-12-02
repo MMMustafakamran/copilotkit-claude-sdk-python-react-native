@@ -158,3 +158,40 @@ Never 3000 / 8000 (QA-RULES §4). A new repo takes a free block and is added to 
 | copilotkit-built-in-agent-vue (`built-in-agent/vue`) | 5180 | frontend (Vite; doc: 5173, via --port) |
 |  | 8480 | Copilot Runtime (backend/server.ts; doc: 8200, via PORT): /api/copilotkit, -single, -supersede, -sqlite, local MCP stand-ins |
 |  | 8481 | stand-in remote AG-UI agent (backend/harness/remote-agui-server.ts; doc: 8000), HttpAgent target |
+| Strands-Typescript-Angular (`strands-typescript/angular`) | 4250 | frontend (ng serve) |
+|  | 4251 | ng serve for frontend-headless/ (Headless UI page only) |
+|  | 8250 | Copilot Runtime (frontend/server.ts), /threads mount |
+|  | 8251 | Strands agent server (backend/main.ts, Node): / quickstart agent, /subagents |
+| Strands-Typescript-Vue (`strands-typescript/vue`) | 5140 | frontend (Vite) |
+|  | 8140 | runtime (my-copilot-app, one runtime per path prefix) |
+|  | 8141 | agent for the quickstart and guide pages incl. chat pages (backend/main.ts, Node) |
+|  | 8144 | page agents: generative UI |
+|  | 8145 | the Vue quickstart's own server.ts (quickstart route only) |
+|  | 8146 | page agents: shared state, HITL, sub-agents |
+| Strands-Typscript-React (`strands-typescript/react`) | 3110 | frontend (Next.js; Copilot Runtime at /api/copilotkit) |
+|  | 8111 | quickstart agent (backend/main.ts, Node) |
+|  | 8112 | showcase agent server (backend/showcase: Code-tab agents; frontend AGENT_URL) |
+|  | 8113 | page agents from the guide pages' own snippets (backend/pages) |
+| Strands-Typescript-React-Native (`strands-typescript/react-native`) | 8390 | Metro (React Native dev server); the debug app reaches it at 10.0.2.2:8390 |
+|  | 8391 | quickstart Copilot Runtime (MyCopilotApp/server.ts) |
+|  | 8392 | page runtimes (MyCopilotApp/runtime/pages-server.ts), one per guide page with a Strands agent |
+|  | 8393 | Strands agent server (backend/, Node) |
+|  | 8399 | device mirror (autorecorder/actions/android-mirror.ts, started by the recorder): the emulator screen as the demo window |
+| copilotkit-claude-sdk-typescript-react (`claude-sdk-typescript/react`) | 3370 | frontend (Next.js dev; every Copilot Runtime route at /api/copilotkit*) |
+|  | 8490 | Claude Agent SDK agent server (backend/src/agent-server.ts, Express; doc 8000, AGENT_PORT) |
+| copilotkit-claude-sdk-typescript-angular (`claude-sdk-typescript/angular`) | 4360 | frontend (ng serve) |
+|  | 8540 | Copilot Runtime (frontend/server.ts): /api/copilotkit (Claude agent, Intelligence) and /api/copilotkit-builtin (Built-in Agent pages) |
+|  | 8541 | Claude Agent SDK agent (backend/main.ts, Express, AG-UI over SSE) |
+| copilotkit-claude-sdk-typescript-vue (`claude-sdk-typescript/vue`) | 5190 | frontend (Vite; doc: 5173, via --port / VITE_PORT); proxies /api and /harness to 8550, /agent to 8551 |
+|  | 8550 | Copilot Runtime (backend/src/runtime-server.ts; doc: 8200, via PORT): /api/copilotkit and the per-page runtimes |
+|  | 8551 | Claude Agent SDK agent server (backend/src/agent-server.ts; doc: 8000, via AGENT_PORT / AGENT_URL), one ClaudeAgentAdapter per agent id |
+| copilotkit-claude-sdk-python-react (`claude-sdk-python/react`) | 3380 | frontend (Next.js dev; doc: 3000; every Copilot Runtime route at /api/copilotkit*) |
+|  | 8560 | Claude Agent SDK agent server (backend/src/agent_server.py, FastAPI; doc: 8000, via AGENT_PORT / AGENT_URL) |
+|  | 8561 | reserved: the doc's MCP server example (doc: 3101); no page runs it |
+| copilotkit-claude-sdk-python-angular (`claude-sdk-python/angular`) | 4370 | frontend (ng serve) |
+|  | 8570 | Copilot Runtime (frontend/server.ts): /api/copilotkit, default Claude agent plus every section's agents (frontend/runtime/agents/*.ts) |
+|  | 8571 | Claude Agent SDK Python agent (backend/main.py, FastAPI/uvicorn, AG-UI over SSE; backend/agents/*.py auto-mounted) |
+|  | 8572 | SQLite AgentRunner runtime (frontend/runtime/agents/backend.ts, BACKEND_SQLITE_PORT; Backend pages only) |
+| copilotkit-claude-sdk-python-vue (`claude-sdk-python/vue`) | 5200 | frontend (Vite; source: 5273, via VITE_PORT / --port); proxies /api and /harness to 8580, /agent to 8581 |
+|  | 8580 | Copilot Runtime (frontend/server.ts; source: 8300, via PORT): /api/copilotkit and the per-page runtimes |
+|  | 8581 | Claude Agent SDK (Python) agent server (backend/src/agent_server.py; source: 8100, via AGENT_PORT / AGENT_URL), one ClaudeAgentAdapter per agent id |
