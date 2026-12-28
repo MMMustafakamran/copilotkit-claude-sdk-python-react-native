@@ -1,6 +1,6 @@
 {
  "root": "react-native/claude-sdk-python",
- "savedAt": "2026-11-30",
+ "savedAt": "2026-12-24",
  "pages": [
   {
    "url": "/react-native/claude-sdk-python",
@@ -28,11 +28,6 @@
    "group": "Generative UI"
   },
   {
-   "url": "/react-native/claude-sdk-python/webmcp",
-   "name": "WebMCP",
-   "group": "Interactivity > Human-in-the-loop"
-  },
-  {
    "url": "/react-native/claude-sdk-python/multi-agent/subagents",
    "name": "Sub-agents",
    "group": "Agent capabilities"
@@ -46,21 +41,6 @@
    "url": "/react-native/claude-sdk-python/community-frameworks",
    "name": "Community frameworks",
    "group": "Other > Troubleshooting"
-  },
-  {
-   "url": "/react-native/claude-sdk-python/generative-ui/tool-based",
-   "name": "Components as Tools",
-   "group": "Generative UI > Controlled"
-  },
-  {
-   "url": "/react-native/claude-sdk-python/generative-ui/tool-rendering",
-   "name": "Tool Call Rendering",
-   "group": "Generative UI > Controlled"
-  },
-  {
-   "url": "/react-native/claude-sdk-python/generative-ui/state-rendering",
-   "name": "State Rendering",
-   "group": "Generative UI > Controlled"
   },
   {
    "url": "/react-native/claude-sdk-python/prebuilt-components",
@@ -81,6 +61,21 @@
    "url": "/react-native/claude-sdk-python/custom-look-and-feel/headless-ui",
    "name": "Headless UI",
    "group": "Basics > Custom Look and Feel"
+  },
+  {
+   "url": "/react-native/claude-sdk-python/generative-ui/tool-based",
+   "name": "Components as Tools",
+   "group": "Generative UI > Controlled"
+  },
+  {
+   "url": "/react-native/claude-sdk-python/generative-ui/tool-rendering",
+   "name": "Tool Call Rendering",
+   "group": "Generative UI > Controlled"
+  },
+  {
+   "url": "/react-native/claude-sdk-python/generative-ui/state-rendering",
+   "name": "State Rendering",
+   "group": "Generative UI > Controlled"
   },
   {
    "url": "/react-native/claude-sdk-python/shared-state",
@@ -121,11 +116,6 @@
    "url": "/react-native/claude-sdk-python/human-in-the-loop/governed-actions",
    "name": "Governed Action Approval UI",
    "group": "Interactivity > Human-in-the-loop"
-  },
-  {
-   "url": "/react-native/claude-sdk-python/inspector",
-   "name": "Inspector",
-   "group": "Backend > Debugging"
   },
   {
    "url": "/react-native/claude-sdk-python/vs-code-extension",

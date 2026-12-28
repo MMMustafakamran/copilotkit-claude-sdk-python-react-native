@@ -3,7 +3,7 @@ name = "backend"
 version = "0.1.0"
 requires-python = ">=3.12"
 dependencies = [
-    "ag-ui-claude-sdk>=0.2.4",
+    "ag-ui-claude-sdk>=0.3.1",
     "ag-ui-protocol>=1.0.0",
     "anthropic>=2.10.0",
     "claude-agent-sdk>=0.2.170",

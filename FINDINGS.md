@@ -2,7 +2,7 @@
 
 Open doc defects for https://docs.copilotkit.ai/react-native/claude-sdk-python, found by following each page verbatim in this harness (Android emulator; iOS is not testable on Windows). Statuses are from reading today's pages and the harness code; the CI probe has not run on them yet (`"probed": false` in `assignment.json`).
 
-Stack: `@copilotkit/react-native` 1.90.2, `@copilotkit/runtime` 1.90.2, `@ag-ui/client` 1.0.5, React Native 0.88.1 (React Native CLI), React 19.3.0, Expo 58.0.26 (Expo modules), `react-native-streamdown` 0.3.0, `react-native-worklets` 0.14.0, `react-native-reanimated` 4.8.0, `@babel/core` 7.29.13 / `@babel/traverse` 7.29.14 (pinned, see #7) · `claude-agent-sdk` 0.2.170, `ag-ui-claude-sdk` 0.2.4, `anthropic` 2.10.0, `ag-ui-protocol` 1.0.0, FastAPI 0.165.0 · Node 26.7.0, npm 12, Python 3.13 · Android emulator API 36 (x86_64) · Microsoft Windows 11 Pro · docs snapshot 2026-12-01.
+Stack: `@copilotkit/react-native` 1.93.2, `@copilotkit/runtime` 1.93.2, `@ag-ui/client` 1.0.8, React Native 0.88.1 (React Native CLI), React 19.3.0, Expo 58.0.26 (Expo modules), `react-native-streamdown` 0.3.0, `react-native-worklets` 0.14.3, `react-native-reanimated` 4.8.1, `@babel/core` 7.29.13 / `@babel/traverse` 7.29.14 (pinned, see #7) · `claude-agent-sdk` 0.2.197, `ag-ui-claude-sdk` 0.3.1, `anthropic` 2.10.0, `ag-ui-protocol` 1.0.0, FastAPI 0.165.0 · Node 26.7.0, npm 12, Python 3.13 · Android emulator API 36 (x86_64) · Microsoft Windows 11 Pro · docs snapshot 2026-12-01.
 
 ## Dev blockers
 
@@ -61,7 +61,3 @@ Stack: `@copilotkit/react-native` 1.90.2, `@copilotkit/runtime` 1.90.2, `@ag-ui/
 - **#16** Governed Action Approval UI: the interrupt agent example is LangGraph only (`from langgraph.types import interrupt`, `deliver_email` undefined); the page is run with its `useHumanInTheLoop` path.
 - **#17** Programmatic Control: "Wrap Claude Agent SDK once to expose that endpoint" shows no code; the subscribe excerpt uses an undefined `setStatus`, and nothing renders `request`.
 - **#18** Prebuilt Components, Markdown, Headless UI, Multimodal Attachments, Render agent state and Governed Actions show no agent: they run on the quickstart's runtime (`localhost:8200`, its built-in OpenAI agent), so a Claude agent is never involved (see #1). Headless Interrupts and Programmatic Control also show none and run on the `ClaudeAgentAdapter` from the Claude Agent SDK quickstart's `main.py`.
-
-## Build-only
-
-- **#19** WebMCP: the snippet calls `searchOrders(status)`, never defined (TS2304). The page itself says WebMCP is a no-op on React Native.
