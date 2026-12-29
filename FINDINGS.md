@@ -2,7 +2,7 @@
 
 Open doc defects for https://docs.copilotkit.ai/react-native/claude-sdk-python, found by following each page verbatim in this harness (Android emulator; iOS is not testable on Windows). Statuses are from reading today's pages and the harness code; the CI probe has not run on them yet (`"probed": false` in `assignment.json`).
 
-Stack: `@copilotkit/react-native` 1.93.2, `@copilotkit/runtime` 1.93.2, `@ag-ui/client` 1.0.8, React Native 0.88.1 (React Native CLI), React 19.3.0, Expo 58.0.26 (Expo modules), `react-native-streamdown` 0.3.0, `react-native-worklets` 0.14.3, `react-native-reanimated` 4.8.1, `@babel/core` 7.29.13 / `@babel/traverse` 7.29.14 (pinned, see #7) · `claude-agent-sdk` 0.2.197, `ag-ui-claude-sdk` 0.3.1, `anthropic` 2.10.0, `ag-ui-protocol` 1.0.0, FastAPI 0.165.0 · Node 26.7.0, npm 12, Python 3.13 · Android emulator API 36 (x86_64) · Microsoft Windows 11 Pro · docs snapshot 2026-12-01.
+Stack: `@copilotkit/react-native` 1.93.2, `@copilotkit/runtime` 1.93.2, `@ag-ui/client` 1.0.9, React Native 0.88.1 (React Native CLI), React 19.3.0, Expo 58.0.26 (Expo modules), `react-native-streamdown` 0.3.0, `react-native-worklets` 0.14.3, `react-native-reanimated` 4.8.1, `@babel/core` 7.29.13 / `@babel/traverse` 7.29.14 (pinned, see #7) · `claude-agent-sdk` 0.2.197, `ag-ui-claude-sdk` 0.3.1, `anthropic` 2.10.0, `ag-ui-protocol` 1.0.1, FastAPI 0.165.0 · Node 26.7.0, npm 12, Python 3.13 · Android emulator API 36 (x86_64) · Microsoft Windows 11 Pro · docs snapshot 2026-12-01.
 
 ## Dev blockers
 

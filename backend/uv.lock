@@ -26,14 +26,14 @@ wheels = [
 
 [[package]]
 name = "ag-ui-protocol"
-version = "1.0.0"
+version = "1.0.1"
 source = { registry = "https://pypi.org/simple" }
 dependencies = [
     { name = "pydantic" },
 ]
-sdist = { url = "https://files.pythonhosted.org/packages/57/92/d88fdc7f4648dc38d3d54c595066bb3e63a4c091884ffb2f98272c33eef8/ag_ui_protocol-1.0.0.tar.gz", hash = "sha256:cfebecef2e7bc942cc8a52d908a4ea86a98f631d2ffdc6ec5812bb843eac74fb", size = 30759, upload-time = "2026-09-17T18:31:19.448Z" }
+sdist = { url = "https://files.pythonhosted.org/packages/53/40/4a8d09d178baa28d9eace9c8664bcd5391660d818fd493986420c93b8a9d/ag_ui_protocol-1.0.1.tar.gz", hash = "sha256:87ec16b102e5e1e00d5c995c6bf4d2e6b4a48ddddab1e279f9d45f2759b99912", size = 30800, upload-time = "2026-12-28T19:05:25.001Z" }
 wheels = [
-    { url = "https://files.pythonhosted.org/packages/82/b0/850be4576e6443dc575daa54188d8136ae2b2eca3f19e098e7a088fc9ebc/ag_ui_protocol-1.0.0-py3-none-any.whl", hash = "sha256:0058eaf0522201089d444e430fc35180bc8ad0222cae39e8568b313e8105d9e6", size = 36842, upload-time = "2026-09-17T18:31:18.471Z" },
+    { url = "https://files.pythonhosted.org/packages/42/ff/7840dc1045a67f6fb8530ecce99882ec78f00e0700cb37dabd7ca4117b7c/ag_ui_protocol-1.0.1-py3-none-any.whl", hash = "sha256:aa265313a9f2ea2a94ca781a9cfaffca350d504d7185f76506aa55196d7e1fac", size = 36888, upload-time = "2026-12-28T19:05:24.037Z" },
 ]
 
 [[package]]
@@ -112,7 +112,7 @@ dependencies = [
 [package.metadata]
 requires-dist = [
     { name = "ag-ui-claude-sdk", specifier = ">=0.3.1" },
-    { name = "ag-ui-protocol", specifier = ">=1.0.0" },
+    { name = "ag-ui-protocol", specifier = ">=1.0.1" },
     { name = "anthropic", specifier = ">=2.10.0" },
     { name = "claude-agent-sdk", specifier = ">=0.2.170" },
     { name = "fastapi", specifier = ">=0.165.0" },
